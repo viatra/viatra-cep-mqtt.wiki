@@ -25,5 +25,10 @@ The goal of this demo is to demonstrate that Viatra CEP can be easily used in em
 
     * Open demo web ui: http://192.168.1.113:8080/demoui
 
+### Installation / update
+
+    * Copy the new version to the _/home/pi/demo_ folder
+    * Copy the new ui version to the _/home/pi/demoui_ folder
+    * Run the _/home/pi/start_demo.sh_ script
 
 
